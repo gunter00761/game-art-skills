@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flash 龙骨挂点制作与核对"
+  short_description: "将 Spine 变量动作对照 Flash 时间轴并检查 Lua 项目的龙骨导出包"
+  default_prompt: "用 $flash-dragonbones 核对当前工程的 Spine 变量、Flash 标签、龙骨 XML 与贴图。"
